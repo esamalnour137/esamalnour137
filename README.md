@@ -6,7 +6,7 @@ I'm a Cloud & Infrastructure Engineer focused on designing, automating, and scal
 
 • Cloud Platform: Microsoft Azure (VNets, Subnets, NSGs, Private Endpoints, Storage, AKS, APIM, Key Vault, RBAC)
 
-• Infrastructure as Code: Terraform (azurerm), modular architecture, remote state management, drift detection
+• Infrastructure as Code: Terraform, modular architecture, remote state management, drift detection
 
 • Configuration & Automation: Ansible, Linux administration, Bash, PowerShell
 
